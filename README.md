@@ -110,12 +110,10 @@ http://127.0.0.1:5000
 
 ## Deployment
 
-The application can be deployed on platforms such as:
+The application can be deployed on platform :
 
 - Render
-- Railway
-- PythonAnywhere
-
+  
 ---
 
 ## Contributing
